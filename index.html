@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Frontend Mentor | Time tracking dashboard</title>
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <section class="dashboard">
+          <div class="header">
+            <div class="author">
+              <img
+                class="author__avatar"
+                src="./images/image-jeremy.png"
+                alt="Jeremy avatar"
+              />
+              <div class="author__content">
+                <p class="author__subtitle text-preset-6">Report for</p>
+                <p class="author__title text-preset-4">Jeremy Robson</p>
+              </div>
+            </div>
+            <ul class="header__btns">
+              <li>
+                <button class="header__btn text-preset-5" type="button">
+                  Daily
+                </button>
+              </li>
+              <li>
+                <button class="header__btn text-preset-5" type="button">
+                  Weekly
+                </button>
+              </li>
+              <li>
+                <button class="header__btn text-preset-5" type="button">
+                  Monthly
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div class="card card__work">
+            <div class="card__content">
+              <div class="card__content-block">
+                <h2 class="card__title text-preset-5-medium">Work</h2>
+                <button class="card__options" type="button">
+                  <img src="./images/icon-ellipsis.svg" alt="..." />
+                </button>
+              </div>
+              <div class="card__content-block">
+                <p class="card__current text-preset-3">32hrs</p>
+                <p class="card__previous text-preset-6">Last Week - 36hrs</p>
+              </div>
+            </div>
+          </div>
+          <div class="card card__play">
+            <div class="card__content">
+              <div class="card__content-block">
+                <h2 class="card__title text-preset-5-medium">Play</h2>
+                <button class="card__options" type="button">
+                  <img src="./images/icon-ellipsis.svg" alt="..." />
+                </button>
+              </div>
+              <div class="card__content-block">
+                <p class="card__current text-preset-3">10hrs</p>
+                <p class="card__previous text-preset-6">Last Week - 36hrs</p>
+              </div>
+            </div>
+          </div>
+          <div class="card card__study">
+            <div class="card__content">
+              <div class="card__content-block">
+                <h2 class="card__title text-preset-5-medium">Study</h2>
+                <button class="card__options" type="button">
+                  <img src="./images/icon-ellipsis.svg" alt="..." />
+                </button>
+              </div>
+              <div class="card__content-block">
+                <p class="card__current text-preset-3">4hrs</p>
+                <p class="card__previous text-preset-6">Last Week - 7hrs</p>
+              </div>
+            </div>
+          </div>
+          <div class="card card__exercise">
+            <div class="card__content">
+              <div class="card__content-block">
+                <h2 class="card__title text-preset-5-medium">Exercise</h2>
+                <button class="card__options" type="button">
+                  <img src="./images/icon-ellipsis.svg" alt="..." />
+                </button>
+              </div>
+              <div class="card__content-block">
+                <p class="card__current text-preset-3">4hrs</p>
+                <p class="card__previous text-preset-6">Last Week - 5hrs</p>
+              </div>
+            </div>
+          </div>
+          <div class="card card__social">
+            <div class="card__content">
+              <div class="card__content-block">
+                <h2 class="card__title text-preset-5-medium">Social</h2>
+                <button class="card__options" type="button">
+                  <img src="./images/icon-ellipsis.svg" alt="..." />
+                </button>
+              </div>
+              <div class="card__content-block">
+                <p class="card__current text-preset-3">5hrs</p>
+                <p class="card__previous text-preset-6">Last Week - 10hrs</p>
+              </div>
+            </div>
+          </div>
+          <div class="card card__selfcare">
+            <div class="card__content">
+              <div class="card__content-block">
+                <h2 class="card__title text-preset-5-medium">Self Care</h2>
+                <button class="card__options" type="button">
+                  <img src="./images/icon-ellipsis.svg" alt="..." />
+                </button>
+              </div>
+              <div class="card__content-block">
+                <p class="card__current text-preset-3">2hrs</p>
+                <p class="card__previous text-preset-6">Last Week - 2hrs</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
